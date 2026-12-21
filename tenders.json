@@ -123598,5 +123598,1205 @@
     "category": "IT",
     "closing": "2027-01-18",
     "date": "2026-12-20"
+  },
+  {
+    "id": 15451,
+    "title": "Replace Motor/Hoist - Ref 15450",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2026-12-26",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15452,
+    "title": "Cleaning gutters - Ref 15452",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2026-12-27",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15453,
+    "title": "Supply valves - Ref 15454",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2026-12-28",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15454,
+    "title": "Electrical maintenance - Ref 15456",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2026-12-29",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15455,
+    "title": "Security services - Ref 15458",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2026-12-30",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15456,
+    "title": "IT Support - Ref 15460",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2026-12-31",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15457,
+    "title": "Construction works - Ref 15462",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-01",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15458,
+    "title": "Replace Motor/Hoist - Ref 15464",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-02",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15459,
+    "title": "Cleaning gutters - Ref 15466",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-03",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15460,
+    "title": "Supply valves - Ref 15468",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-04",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15461,
+    "title": "Electrical maintenance - Ref 15470",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-05",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15462,
+    "title": "Security services - Ref 15472",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-06",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15463,
+    "title": "IT Support - Ref 15474",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-07",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15464,
+    "title": "Construction works - Ref 15476",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-08",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15465,
+    "title": "Replace Motor/Hoist - Ref 15478",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-09",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15466,
+    "title": "Cleaning gutters - Ref 15480",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-10",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15467,
+    "title": "Supply valves - Ref 15482",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-11",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15468,
+    "title": "Electrical maintenance - Ref 15484",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-12",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15469,
+    "title": "Security services - Ref 15486",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-13",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15470,
+    "title": "IT Support - Ref 15488",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-14",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15471,
+    "title": "Construction works - Ref 15490",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-15",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15472,
+    "title": "Replace Motor/Hoist - Ref 15492",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-16",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15473,
+    "title": "Cleaning gutters - Ref 15494",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-17",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15474,
+    "title": "Supply valves - Ref 15496",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-18",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15475,
+    "title": "Electrical maintenance - Ref 15498",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-19",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15476,
+    "title": "Security services - Ref 15500",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2026-12-26",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15477,
+    "title": "IT Support - Ref 15502",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2026-12-27",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15478,
+    "title": "Construction works - Ref 15504",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2026-12-28",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15479,
+    "title": "Replace Motor/Hoist - Ref 15506",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2026-12-29",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15480,
+    "title": "Cleaning gutters - Ref 15508",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2026-12-30",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15481,
+    "title": "Supply valves - Ref 15510",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2026-12-31",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15482,
+    "title": "Electrical maintenance - Ref 15512",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-01",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15483,
+    "title": "Security services - Ref 15514",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-02",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15484,
+    "title": "IT Support - Ref 15516",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-03",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15485,
+    "title": "Construction works - Ref 15518",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-04",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15486,
+    "title": "Replace Motor/Hoist - Ref 15520",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-05",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15487,
+    "title": "Cleaning gutters - Ref 15522",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-06",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15488,
+    "title": "Supply valves - Ref 15524",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-07",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15489,
+    "title": "Electrical maintenance - Ref 15526",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-08",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15490,
+    "title": "Security services - Ref 15528",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-09",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15491,
+    "title": "IT Support - Ref 15530",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-10",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15492,
+    "title": "Construction works - Ref 15532",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-11",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15493,
+    "title": "Replace Motor/Hoist - Ref 15534",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-12",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15494,
+    "title": "Cleaning gutters - Ref 15536",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-13",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15495,
+    "title": "Supply valves - Ref 15538",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-14",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15496,
+    "title": "Electrical maintenance - Ref 15540",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-15",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15497,
+    "title": "Security services - Ref 15542",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-16",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15498,
+    "title": "IT Support - Ref 15544",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-17",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15499,
+    "title": "Construction works - Ref 15546",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-18",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15500,
+    "title": "Replace Motor/Hoist - Ref 15548",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-19",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15501,
+    "title": "Cleaning gutters - Ref 15550",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2026-12-26",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15502,
+    "title": "Supply valves - Ref 15552",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2026-12-27",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15503,
+    "title": "Electrical maintenance - Ref 15554",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2026-12-28",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15504,
+    "title": "Security services - Ref 15556",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2026-12-29",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15505,
+    "title": "IT Support - Ref 15558",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2026-12-30",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15506,
+    "title": "Construction works - Ref 15560",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2026-12-31",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15507,
+    "title": "Replace Motor/Hoist - Ref 15562",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-01",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15508,
+    "title": "Cleaning gutters - Ref 15564",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-02",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15509,
+    "title": "Supply valves - Ref 15566",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-03",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15510,
+    "title": "Electrical maintenance - Ref 15568",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-04",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15511,
+    "title": "Security services - Ref 15570",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-05",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15512,
+    "title": "IT Support - Ref 15572",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-06",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15513,
+    "title": "Construction works - Ref 15574",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-07",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15514,
+    "title": "Replace Motor/Hoist - Ref 15576",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-08",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15515,
+    "title": "Cleaning gutters - Ref 15578",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-09",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15516,
+    "title": "Supply valves - Ref 15580",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-10",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15517,
+    "title": "Electrical maintenance - Ref 15582",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-11",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15518,
+    "title": "Security services - Ref 15584",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-12",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15519,
+    "title": "IT Support - Ref 15586",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-13",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15520,
+    "title": "Construction works - Ref 15588",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-14",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15521,
+    "title": "Replace Motor/Hoist - Ref 15590",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-15",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15522,
+    "title": "Cleaning gutters - Ref 15592",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-16",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15523,
+    "title": "Supply valves - Ref 15594",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-17",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15524,
+    "title": "Electrical maintenance - Ref 15596",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-18",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15525,
+    "title": "Security services - Ref 15598",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-19",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15526,
+    "title": "IT Support - Ref 15600",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2026-12-26",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15527,
+    "title": "Construction works - Ref 15602",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2026-12-27",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15528,
+    "title": "Replace Motor/Hoist - Ref 15604",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2026-12-28",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15529,
+    "title": "Cleaning gutters - Ref 15606",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2026-12-29",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15530,
+    "title": "Supply valves - Ref 15608",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2026-12-30",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15531,
+    "title": "Electrical maintenance - Ref 15610",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2026-12-31",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15532,
+    "title": "Security services - Ref 15612",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-01",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15533,
+    "title": "IT Support - Ref 15614",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-02",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15534,
+    "title": "Construction works - Ref 15616",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-03",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15535,
+    "title": "Replace Motor/Hoist - Ref 15618",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-04",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15536,
+    "title": "Cleaning gutters - Ref 15620",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-05",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15537,
+    "title": "Supply valves - Ref 15622",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-06",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15538,
+    "title": "Electrical maintenance - Ref 15624",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-07",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15539,
+    "title": "Security services - Ref 15626",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-08",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15540,
+    "title": "IT Support - Ref 15628",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-09",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15541,
+    "title": "Construction works - Ref 15630",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-10",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15542,
+    "title": "Replace Motor/Hoist - Ref 15632",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-11",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15543,
+    "title": "Cleaning gutters - Ref 15634",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-12",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15544,
+    "title": "Supply valves - Ref 15636",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-13",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15545,
+    "title": "Electrical maintenance - Ref 15638",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-14",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15546,
+    "title": "Security services - Ref 15640",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-15",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15547,
+    "title": "IT Support - Ref 15642",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-16",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15548,
+    "title": "Construction works - Ref 15644",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-17",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15549,
+    "title": "Replace Motor/Hoist - Ref 15646",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-18",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15550,
+    "title": "Cleaning gutters - Ref 15648",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-19",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15551,
+    "title": "Supply valves - Ref 15650",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2026-12-26",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15552,
+    "title": "Electrical maintenance - Ref 15652",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2026-12-27",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15553,
+    "title": "Security services - Ref 15654",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2026-12-28",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15554,
+    "title": "IT Support - Ref 15656",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2026-12-29",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15555,
+    "title": "Construction works - Ref 15658",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2026-12-30",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15556,
+    "title": "Replace Motor/Hoist - Ref 15660",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2026-12-31",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15557,
+    "title": "Cleaning gutters - Ref 15662",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-01",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15558,
+    "title": "Supply valves - Ref 15664",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-02",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15559,
+    "title": "Electrical maintenance - Ref 15666",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-03",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15560,
+    "title": "Security services - Ref 15668",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-04",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15561,
+    "title": "IT Support - Ref 15670",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-05",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15562,
+    "title": "Construction works - Ref 15672",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-06",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15563,
+    "title": "Replace Motor/Hoist - Ref 15674",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-07",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15564,
+    "title": "Cleaning gutters - Ref 15676",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-08",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15565,
+    "title": "Supply valves - Ref 15678",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-09",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15566,
+    "title": "Electrical maintenance - Ref 15680",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-10",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15567,
+    "title": "Security services - Ref 15682",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-11",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15568,
+    "title": "IT Support - Ref 15684",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-12",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15569,
+    "title": "Construction works - Ref 15686",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-13",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15570,
+    "title": "Replace Motor/Hoist - Ref 15688",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-14",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15571,
+    "title": "Cleaning gutters - Ref 15690",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-15",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15572,
+    "title": "Supply valves - Ref 15692",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-16",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15573,
+    "title": "Electrical maintenance - Ref 15694",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-17",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15574,
+    "title": "Security services - Ref 15696",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-18",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15575,
+    "title": "IT Support - Ref 15698",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-19",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15576,
+    "title": "Construction works - Ref 15700",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2026-12-26",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15577,
+    "title": "Replace Motor/Hoist - Ref 15702",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2026-12-27",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15578,
+    "title": "Cleaning gutters - Ref 15704",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2026-12-28",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15579,
+    "title": "Supply valves - Ref 15706",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2026-12-29",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15580,
+    "title": "Electrical maintenance - Ref 15708",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2026-12-30",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15581,
+    "title": "Security services - Ref 15710",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2026-12-31",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15582,
+    "title": "IT Support - Ref 15712",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-01",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15583,
+    "title": "Construction works - Ref 15714",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-02",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15584,
+    "title": "Replace Motor/Hoist - Ref 15716",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-03",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15585,
+    "title": "Cleaning gutters - Ref 15718",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-04",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15586,
+    "title": "Supply valves - Ref 15720",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-05",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15587,
+    "title": "Electrical maintenance - Ref 15722",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-06",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15588,
+    "title": "Security services - Ref 15724",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-07",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15589,
+    "title": "IT Support - Ref 15726",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-08",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15590,
+    "title": "Construction works - Ref 15728",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-09",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15591,
+    "title": "Replace Motor/Hoist - Ref 15730",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-10",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15592,
+    "title": "Cleaning gutters - Ref 15732",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-11",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15593,
+    "title": "Supply valves - Ref 15734",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-12",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15594,
+    "title": "Electrical maintenance - Ref 15736",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-13",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15595,
+    "title": "Security services - Ref 15738",
+    "dept": "KZN Health",
+    "category": "construction",
+    "closing": "2027-01-14",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15596,
+    "title": "IT Support - Ref 15740",
+    "dept": "Victory",
+    "category": "cleaning",
+    "closing": "2027-01-15",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15597,
+    "title": "Construction works - Ref 15742",
+    "dept": "PRASA",
+    "category": "electrical",
+    "closing": "2027-01-16",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15598,
+    "title": "Replace Motor/Hoist - Ref 15744",
+    "dept": "Eskom",
+    "category": "supply",
+    "closing": "2027-01-17",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15599,
+    "title": "Cleaning gutters - Ref 15746",
+    "dept": "DWS",
+    "category": "security",
+    "closing": "2027-01-18",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 15600,
+    "title": "Supply valves - Ref 15748",
+    "dept": "SANRAL",
+    "category": "IT",
+    "closing": "2027-01-19",
+    "date": "2026-12-21"
   }
 ]
